@@ -26,6 +26,8 @@ Caze Retail database structure as seen below consists of four tables -
 - Location with 362 rows.
 A description of the table is as follows:
 
+<img width="522" height="610" alt="Untitled (1)" src="https://github.com/user-attachments/assets/5ab262cb-701e-4624-bd1a-a67ee830ac71" />
+
 # Executive Summary
 ### Overview of Findings
 Once order discounts exceed 20%, profit margins begin to decline across 2020-2023, a pattern most pronounced in Office Supplies and Furniture. Discounts of 21-30% begin to produce negative margins in both categories, while Technology is the exception, maintaining a 16% margin. Higher discounts also do not generally bring larger sales: the biggest sales cluster at low-to-moderate discount levels at 20 or below discount, so deeper discounts reduce profit per order without enough extra revenue to offset it. Technology can tolerate deeper discounts than the other categories before margins turn negative. The sections below explore the contributing factors and highlight opportunities for improvement. The overview page of the Caze Retail dashboard is shown below, with more examples throughout the report. The full interactive dashboard can be seen here.
