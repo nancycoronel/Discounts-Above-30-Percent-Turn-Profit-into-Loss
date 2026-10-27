@@ -1,2 +1,96 @@
-# Discounts-Above-20-Percent-Turn-Profit-into-Loss
+# Discounts Above 20 Percent Turn Profit into Loss
 I analyzed Caze Retail store dataset to evaluate the impact of aggressive discounting.  I investigated whether discounts above 20% drove enough sales volume to justify lower returns, or if they dropped margins to the point of turning a profit into a net loss.
+
+# Project Background
+I analyzed the Caze Retail Company dataset from 2020–2023 to evaluate whether high discounts are driving enough extra sales in order to justify lower profits or if they are eating margins away. The analysis focused on weighted average discount, orders and products to identify where discounts work and where they fail. The Caze Retail Company has encountered a total of 50K order lines with 24,928 unique orders with an average weighted discount of 13.8%. The available Caze Retail Company spans through various dimensions and metrics, including, sales, margin, profit, and product category by discount.
+
+Reporting to the Chief Financial Officer, an in depth analysis was conducted to evaluate Caze Retail Company discount performance over several years (2020 -2023) across orders and product categories. This comprehensive review provides insights that pricing analysts can utilize to make comprehensive decisions to optimize on discounts and enhance Caze Retail targeted performance.
+
+The key insights and recommendations focus on the following areas. 
+
+1. Sales– Analyze if high discounts lead to higher sales without jeopardizing margins to inform strategic department decisions.
+2. AOV – identify how discount groups drive order value.
+3. Orders – Analyzing how order volume changes across discount groups and how that affects margins.
+4. Margin trends – Focusing on margins for certain weighted average discount, number of orders placed and total of sales.
+5. Weighted Discount –Identify what group of discounts sees impact on total orders, sales and healthy margins.
+
+
+The SQL queries used to inspect and clean the data for this analysis can be found here [link].  CLEAN
+Targeted SQL queries regarding various business questions can be found here [link]. (SQLMAIN)
+An interactive Tableau dashboard used to report and explore discount trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/DiscountIsATrap/ExecutiveSummary3).
+
+# Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
+Caze Retail database structure as seen below consists of four tables - 
+- Orders with a total of 50K rows and 24,928 unique orders.
+- Products with 1862 rows and 1844 unique products.
+- Customers  3964 rows and unique customers.
+- Location with 362 rows.
+A description of the table is as follows:
+
+# Executive Summary
+### Overview of Findings
+Once order discounts exceed 20%, profit margins begin to decline across 2020-2023, a pattern most pronounced in Office Supplies and Furniture. Discounts of 21-30% begin to produce negative margins in both categories, while Technology is the exception, maintaining a 16% margin. Higher discounts also do not generally bring larger sales: the biggest sales cluster at low-to-moderate discount levels at 20 or below discount, so deeper discounts reduce profit per order without enough extra revenue to offset it. Technology can tolerate deeper discounts than the other categories before margins turn negative. The sections below explore the contributing factors and highlight opportunities for improvement. The overview page of the Caze Retail dashboard is shown below, with more examples throughout the report. The full interactive dashboard can be seen here.
+
+<img width="885" height="262" alt="20percent" src="https://github.com/user-attachments/assets/57985896-eaf9-4f63-956a-e8acbc609af3" />
+
+# Insights Deep Dive
+### Weighted Average Discount
+1. Orders with discounts less than or equal to 20% have healthy positive margins.
+  - Orders with 1-20% discounts generated the highest sales ($5.06M) at a healthy 18% margin and a $533 AOV. This suggests modest discounts can drive sales without losing money.
+  - Orders with 0% discounts generated the second highest sales ($3.9M) but the most orders (9,791), at the highest margin (29%).
+2. Discounts rise, margins drop.
+  - Orders with 21-50% discounts generated less in sales ($1.09M -$1.36M) on fewer orders (1,491-2,494), even though AOV was higher($546-$729). Margins fell from 1.2% at 21-30% to -22% at 31-50%.
+3. Discounts over 50% hurt the entire business.
+  - Orders with discounts over 50% bring in the least total sales of $0.28M while losing the most amount of profit of any discount group of about -$275K, a -97% margin. 
+4. This suggests discounts up to 20% are safe, while discounts above 30% cost more in margin than they bring in sales.
+
+### Sales Performance
+1. Orders with discounts of 20% or less see higher sales.
+  - Orders with discounts 1-20% show largest total sales at $5.06M
+  - Orders with discounts at 0% see $3.9M in sales
+2. Office supplies show the largest total of sales at $1,889.5K for orders receiving 0% discount showing largest order count (8537) and Order value  ($221) across Office Supplies suggesting that Office supplies orders with no discount see larger volume and order value already.
+  - Compared to receiving 31-50% discount where sale ($30.6K), order value ($77) and volume(1,779) tank.
+
+### AOV
+1. Order value increases as discounts go up.
+  - Orders receiving discounts of 31-50% saw the largest order value of $729.
+  - Orders with discounts greater than 50% saw a large drop in order value at $176.
+2. Orders with 0% discounts bring in most orders at moderate value.
+3. Overall discounts of 31-50% result in larger order value.
+  - Technology has the largest order value for orders getting discounts at 31-50% despite having less orders placed.
+  - Orders with discount 31-50% have a negative margin of -22% despite having the largest AOV ($729), suggesting that this range of discount results in purchases of higher value at margin cost.
+    - Technology has the largest order value of $869 while having margins as low as -13%  
+
+### Orders Performance:
+1. Discounts less than or equal to 20% show higher order volume (0%:9791 & 1-20%:9479) despite order value being lower than higher discount groups at (0: $400 & 1-20%: 533) suggesting that sales are being driven by orders with no discounts.
+2. Office Supplies accounts for the largest share of orders at 20% discount or less (15K), about 80% of all orders at that discount level.
+
+### Margin Performance:
+1. Orders with discounts of 20% or less keep healthy margins. 
+  - Majority of orders with discounts below 20% have high sales that progressively decrease both in sales and margins past the 20% decrease.
+2. One order generated the highest sales at $84K with 0% discount at a healthy 26% margin.
+3. Orders with discounts as high as 80% had margins as low as −278%, indicating substantial losses relative to sales. 
+4. Technology gained the most profit at 0% discount at $605K and margins (32%) despite having the least orders at 3,304
+5. Office supplies orders receiving over 50% discount have the worst margins at -108% costing the business the biggest loss at -$182K.
+
+<img width="1133" height="311" alt="category discount" src="https://github.com/user-attachments/assets/5b6fbf29-4b38-41a5-b3a6-c3665b8ef824" />
+
+### Hidden Assets:
+1. Not all sales and orders are driven by high discounts. Office supplies and Technology have the most sales at 0% discount while all maintaining margins up to  33%. 
+  - 3D systems cube printer, 2nd Generation, Magenta holds no discount and high sales at $39K while maintaining a healthy 26% margin.
+
+<img width="1120" height="359" alt="0percent" src="https://github.com/user-attachments/assets/45aa54bd-2ef7-4af4-b37a-c081fefa8913" />
+
+### Sweet Discount Spot:
+1. Products at a 20% discount show a wide range of margins, from 38% to -20%, so some moderately discounted products still lose money.
+
+<img width="1120" height="359" alt="range" src="https://github.com/user-attachments/assets/61c34a64-ff15-42fb-b0cd-b116e338f4a2" />
+
+# Recommendations:
+Based on the uncovered insights, here are actionable points that the Caze Retail Company can take away from the analysis.
+
+1. Sales: Keep standard discounts at or under 20%. That range drives your biggest sales ($5.06M) with healthy margins.
+2. AOV: Don’t use discounts above 20% to lift order size. Orders at 21-50% are bigger (546-729), but they lose margin.
+3. Orders: Discounts above 20% don’t bring more orders. Volume is highest at 0% and 1-20% (9,791 and 9,479) and falls to 1,491-2,494 above that.
+4. Margin trends: Stop discounts over 50% and require approval above 30%. The 50%+ group loses about $275K on only $0.28M in sales.
+5. Weighted discount: Set 20% as the default limit, with Technology allowed up to 30% since it holds its margins. Keep Furniture and Office Supplies at 20%.
