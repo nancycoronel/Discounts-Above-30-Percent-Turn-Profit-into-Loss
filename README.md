@@ -15,7 +15,7 @@ The key insights and recommendations focus on the following areas.
 5. Weighted Discount –Identify what group of discounts sees impact on total orders, sales and healthy margins.
 
 
-Targeted SQL queries regarding various business questions can be found here [01_Deep_Analysis.sql](01_Deep_Analysis.sql).
+Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](01_Deep_Analysis.sql).
 An interactive Tableau dashboard used to report and explore discount trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/DiscountIsATrap/ExecutiveSummary3).
 
 # Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
