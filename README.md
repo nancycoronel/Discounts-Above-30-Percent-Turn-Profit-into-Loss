@@ -95,3 +95,10 @@ Based on the uncovered insights, here are actionable points that the Caze Retail
 3. Orders: Discounts above 20% don’t bring more orders. Volume is highest at 0% and 1-20% (9,791 and 9,479) and falls to 1,491-2,494 above that.
 4. Margin trends: Stop discounts over 50% and require approval above 30%. The 50%+ group loses about $275K on only $0.28M in sales.
 5. Weighted discount: Set 20% as the default limit, with Technology allowed up to 30% since it holds its margins. Keep Furniture and Office Supplies at 20%.
+
+# Limitations:
+
+1. Limited customer behavior insights: The analysis didn't explain why customers purchased more or whether discounts influenced repeat purchases.
+
+2. No unit price or cost data for products discounted above 20%, so I can’t tell whether low margins come from the discount or from products that were already low-margin.
+
