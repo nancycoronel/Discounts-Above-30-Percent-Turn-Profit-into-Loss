@@ -103,3 +103,6 @@ Based on the uncovered insights, here are actionable points that the Caze Retail
 1. Limited customer behavior insights: The analysis didn't explain why customers purchased more or whether discounts influenced repeat purchases.
 
 2. No unit price or cost data for products discounted above 20%, so I can’t tell whether low margins come from the discount or from products that were already low margin.
+
+# Next Steps:
+1. Look into which orders have negative profit margins and which products they carry the most, then do a price review on those products. They may be low priced, high cost items that are being given high discounts on top of already being unprofitable. Then look into how much of each product is sold to see whether these low priced, unprofitable items are driving orders but not bringing in enough sales to justify the impact.
